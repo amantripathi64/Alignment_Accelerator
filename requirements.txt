@@ -1,0 +1,16 @@
+# Tested together on Python 3.12 (Nov 2026). Install with: pip install -r requirements.txt
+streamlit==1.54.0
+pandas==2.3.3
+numpy==2.4.2
+geopandas==1.1.2
+shapely==2.1.2          # needs >= 2.1 (coverage simplification for the map cache)
+pyogrio==0.12.1         # bundles GDAL - no system packages needed
+pyproj==3.7.2
+pyarrow==23.0.0         # reads the map geometry cache (.parquet)
+scikit-learn==1.8.0
+scipy==1.17.0           # HiGHS LP/MILP for the capacitated assignment
+networkx==3.6.1
+PuLP==3.3.0             # bundles the CBC solver for Linux x86_64 / Windows / macOS
+folium==0.20.0
+matplotlib==3.10.8
+openpyxl==3.1.5         # Excel uploads

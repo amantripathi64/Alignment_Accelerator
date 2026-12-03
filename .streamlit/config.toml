@@ -1,0 +1,9 @@
+[server]
+headless = true
+maxUploadSize = 200          # MB per uploaded file
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"

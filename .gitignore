@@ -1,0 +1,23 @@
+# run outputs, local environments and local secrets
+outputs/
+.venv/
+venv/
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+
+# The 850 MB Census ZCTA shapefile is NOT in the repo (GitHub's limit is 100 MB
+# per file). The app runs from the two caches in shape_files/ instead. The state
+# shapefile (15 MB) is in the repo.
+shape_files/tl_2020_us_zcta510.shp
+shape_files/tl_2020_us_zcta510.shx
+shape_files/tl_2020_us_zcta510.dbf
+shape_files/tl_2020_us_zcta510.prj
+shape_files/tl_2020_us_zcta510.cpg
+shape_files/*.xml
+shape_files/*.zip
+
+# never commit client data
+*.xlsx
+*.xls
+data/
