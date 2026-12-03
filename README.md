@@ -15,8 +15,8 @@ You need **Python 3.12** and git.
 
 **Windows (PowerShell)**
 ```
-git clone https://github.com/amantripathi64/territory-alignment-accelerator.git
-cd territory-alignment-accelerator
+git clone https://github.com/amantripathi64/Alignment_Accelerator.git
+cd Alignment_Accelerator
 py -3.12 -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -25,8 +25,8 @@ streamlit run streamlit_app.py
 
 **macOS / Linux**
 ```
-git clone https://github.com/amantripathi64/territory-alignment-accelerator.git
-cd territory-alignment-accelerator
+git clone https://github.com/amantripathi64/Alignment_Accelerator.git
+cd Alignment_Accelerator
 python3.12 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
